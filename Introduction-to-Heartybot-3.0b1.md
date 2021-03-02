@@ -59,7 +59,7 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
    * **team**: Show/set team.
    * **trainer_status**: Set your status
    * **type**: Show boss type.
-* **More Raid states** You can use the following states to indicate your status or state for a raid.
+* **More Raid states** - You can use the following states to indicate your status or state for a raid.
    * :eyes: Interested (int, inter) -  I am interested in going.
    * :vertical_traffic_light: Going (go, goi) -  I'm going to the raid!
    * :door: On My Way (on my way, on my way!, omw, omy) -  I'm on my way!
