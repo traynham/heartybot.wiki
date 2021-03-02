@@ -27,6 +27,16 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
    * You can also get help for a command action. For example, to get help for the !me code command, use "?me code".
    * The help command is contextual and will show you commands based on what channel you are in. For example, a raid channel will show you all the possible commands for that channel.
    * Help is now better at showing command syntax and showing usage examples.
+* **Current Commands**
+   * **boss**: Display bosses
+   * **code**: View a trainer code
+   * **commands**: Show help
+   * **gyms**: Search gyms
+   * **me**: Me card
+   * **pokedex**: View pokemon card
+   * **raid**: List/Create Raids
+   * **types**: View pokemon types
+
 * **Raid Channel has more commands:**
    * **address**: Show gym address.
    * **boss**: View/Set raid boss
@@ -65,3 +75,5 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
 So many ideas, so little time. Heartybot is now open source and available on [Github](https://github.com/traynham/heartybot). In theory, this will allow for more people to contribute to the project in a number of ways. If you are interested in contributing, join the discussion [here](https://github.com/traynham/heartybot/discussions)
 
 Proposed commands and features will be added to [Projects](https://github.com/traynham/heartybot/projects) soon.
+
+A lot of time and work as been put into this project. If you would like to help support the effort, you can sponsor it at [ko-fi.com](https://ko-fi.com/heartyjessman)
