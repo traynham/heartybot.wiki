@@ -6,7 +6,7 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
 * **Raids**
    * Raids are reported in a new "#raids" channel which automatically cleans up after itself.
    * This channel will display raid cards for current raids.
-* Less discord channels are needed. Raid feed and report raids are now a single channel. Static command list channel is now irrelevant.
+* Less discord channels are needed. "Raid feed" and "report raids" are now a single channel. The static "command list" channel is now irrelevant.
 
 # Missing Features
 
