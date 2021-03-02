@@ -16,7 +16,7 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
 
 # New Features
 
-* Raid status cards a kept up to date.
+* Raid status cards are kept up to date.
 * Commands and actions attempt to have easily remembered aliases. For example, instead of "!boss" you can use "!b" or "!bos". For a list of valid aliases use the help command.
 * Some commands, such as !raid, may prompt you for further information if it is missing or can't figure it out.
 * Most commands allow you to get just the information you want For example, `!b 5` will return a list of Tier 5 raid bosses.
