@@ -55,7 +55,7 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
    * :ticket: Invite (inv, invite me) -  I need a remote raid invite
    * :ok: Ready (rea) -  I'm ready to go in
    * :x: Cancel (can) -  Sorry, I can't make it.
-   * :speaking_head_in_silhouette: Reporting (rep, report) -  I'm just reporting the raid.
+   * Reporting (rep, report) -  I'm just reporting the raid.
    * :heavy_check_mark: Done (don, dn) -  I completed the raid.
 
 # Future
