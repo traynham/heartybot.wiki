@@ -20,7 +20,7 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
 * Commands and actions attempt to have easily remembered aliases. For example, instead of "!boss" you can use "!b" or "!bos". For a list of valid aliases use the help command.
 * Some commands, such as !raid, may prompt you for further information if it is missing or can't figure it out.
 * Most commands allow you to get just the information you want For example, `!b 5` will return a list of Tier 5 raid bosses.
-* Raid channels allow you to request more information. For example you can use `fast` to see the bosses fast moves or `perfect` to see what a bosses perfect cps are.
+* Raid channels allow you to request more information. For example, you can use `fast` to see the bosses fast moves or `perfect` to see what a bosses perfect cps are.
 * **!Help command**
    * The new help command can be accessed by entering a "?".
    * You can get help for any command by using the "?" prefix. For example, use "?raid" to get help for the raid command.
