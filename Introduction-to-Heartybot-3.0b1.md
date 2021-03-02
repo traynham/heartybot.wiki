@@ -62,6 +62,6 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
 
 # Future
 
-So many ideas, so little time. [Heartybot](https://github.com/traynham/heartybot) is now open source and available on github. In theory, this will allow for more people to contribute to the project in a number of ways. If you are interested in contributing, join the discussion [here](https://github.com/traynham/heartybot/discussions)
+So many ideas, so little time. Heartybot is now open source and available on [Github](https://github.com/traynham/heartybot). In theory, this will allow for more people to contribute to the project in a number of ways. If you are interested in contributing, join the discussion [here](https://github.com/traynham/heartybot/discussions)
 
 Proposed commands and features will be added to [Projects](https://github.com/traynham/heartybot/projects) soon.
