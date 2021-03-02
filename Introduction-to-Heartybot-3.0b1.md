@@ -46,8 +46,17 @@ Heartybot 3.0 has been rewritten in node.js and discord.js from the ground up in
    * **team**: Show/set team.
    * **trainer_status**: Set your status
    * **type**: Show boss type.
-* **More Raid states**
-
+* **More Raid states** You can use the following states to indicate your status or state for a raid.
+   * :eyes: Interested (int, inter) -  I am interested in going.
+   * :vertical_traffic_light: Going (go, goi) -  I'm going to the raid!
+   * :door: On My Way (on my way, on my way!, omw, omy) -  I'm on my way!
+   * :red_car: Driving (d, dri, drive) -  I am currently driving.
+   * :world_map: Here (her) -  I am at the raid IRL.
+   * :ticket: Invite (inv, invite me) -  I need a remote raid invite
+   * :ok: Ready (rea) -  I'm ready to go in
+   * :x: Cancel (can) -  Sorry, I can't make it.
+   * :speaking_head_in_silhouette: Reporting (rep, report) -  I'm just reporting the raid.
+   * :heavy_check_mark: Done (don, dn) -  I completed the raid.
 
 # Future
 
