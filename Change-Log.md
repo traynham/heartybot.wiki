@@ -1,0 +1,6 @@
+**03-06-21**
+* Told Jeeves to skip deleting pinned messages in Raid channels.
+
+**03-03-21**
+* Fixed several issues related to reporting raids with eggs.
+* Fixed an issue where using `hatches` in a raid channel did not update status messages.
