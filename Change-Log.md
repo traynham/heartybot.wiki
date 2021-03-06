@@ -4,3 +4,6 @@
 **03-03-21**
 * Fixed several issues related to reporting raids with eggs.
 * Fixed an issue where using `hatches` in a raid channel did not update status messages.
+
+**03-01-21**
+* Heartybot 3.0b1 released.
