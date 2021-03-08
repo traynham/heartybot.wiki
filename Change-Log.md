@@ -1,3 +1,6 @@
+**03-08-21**
+* Fixed issue where megas were not getting extracted properly for pokedex and bosses.
+
 **03-06-21**
 * Told Jeeves to skip deleting pinned messages in Raid channels.
 
