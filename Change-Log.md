@@ -2,6 +2,7 @@
 * Fixed issue where megas were not getting extracted properly for pokedex and bosses.
 * Reset pokemon and gym image code for better presentation.
 * Added author avatar and username to raid status message footer.
+* Fixed an issue where mega pokemon and mega eggs were not being detected properly on raid creation and boss changes.
 
 **03-06-21**
 * Told Jeeves to skip deleting pinned messages in Raid channels.
