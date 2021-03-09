@@ -4,6 +4,7 @@
 * Added author avatar and username to raid status message footer.
 * Fixed an issue where mega pokemon and mega eggs were not being detected properly on raid creation and boss changes.
 * Removed ambiguous and confusing `start` name and aliases for pull command.
+* Added “Pull” time to raid status message.
 
 **03-06-21**
 * Told Jeeves to skip deleting pinned messages in Raid channels.
