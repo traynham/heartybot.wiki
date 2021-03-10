@@ -1,3 +1,7 @@
+**03-10-21**
+* Updated the `!pokedex` bot command to request specific information. For example, `!pokedex perfect aggron` will return a card with only the prefect CPs listed. It also works for charge, fast, and type.
+* Fixed several bugs and added some code to make finding pokemon more robust.
+
 **03-08-21**
 * Fixed issue where megas were not getting extracted properly for pokedex and bosses.
 * Reset pokemon and gym image code for better presentation.
